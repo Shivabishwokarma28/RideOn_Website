@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|solutionrelative:rideon_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|solutionrelative:rideon_web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|solutionrelative:rideon_web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_web\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|solutionrelative:rideon_web\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321F2506-0DFA-F167-1E59-104888AA6B0A}|RideOn_API\\RideOn_API.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{321F2506-0DFA-F167-1E59-104888AA6B0A}|RideOn_API\\RideOn_API.csproj|solutionrelative:rideon_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321F2506-0DFA-F167-1E59-104888AA6B0A}|RideOn_API\\RideOn_API.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{321F2506-0DFA-F167-1E59-104888AA6B0A}|RideOn_API\\RideOn_API.csproj|solutionrelative:rideon_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|solutionrelative:rideon_web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|c:\\users\\shiva bishwokarma\\documents\\c#project\\csharpcode\\asp.net core\\rideon\\rideon_web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98AD8F96-2C27-EC45-B854-8408EE5A10C2}|RideOn_Web\\RideOn_Web.csproj|solutionrelative:rideon_web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RideOn_Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RideOn_Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAgMzMzMzMvwGQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T06:11:01.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_API\\Program.cs",
+              "RelativeDocumentMoniker": "RideOn_API\\Program.cs",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_API\\Program.cs",
+              "RelativeToolTip": "RideOn_API\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAABgPQAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:45:39.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_API\\appsettings.json",
+              "RelativeDocumentMoniker": "RideOn_API\\appsettings.json",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_API\\appsettings.json",
+              "RelativeToolTip": "RideOn_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-12T11:42:39.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "RideOn_Web\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "RideOn_Web\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAC0AAAAASGZmZmYOwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:40:59.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RideOn_Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RideOn_Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAD4AAACATTMzMzMfwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:40:34.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "RideOn_Web\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "RideOn_Web\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T11:22:10.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RideOn_Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RideOn_Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T10:07:06.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RideOn_Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\shiva bishwokarma\\Documents\\C#project\\Csharpcode\\ASP.NET CORE\\RideOn\\RideOn_Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RideOn_Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:03:25.559Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

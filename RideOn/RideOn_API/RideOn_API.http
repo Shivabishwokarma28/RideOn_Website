@@ -1,0 +1,6 @@
+@RideOn_API_HostAddress = http://localhost:5263
+
+GET {{RideOn_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

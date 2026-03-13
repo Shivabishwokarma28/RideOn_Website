@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RideOn_Web/1.0.0": {
+        "runtime": {
+          "RideOn_Web.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RideOn_Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

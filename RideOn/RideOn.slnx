@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RideOn_API/RideOn_API.csproj" />
+  <Project Path="RideOn_Web/RideOn_Web.csproj" />
+</Solution>

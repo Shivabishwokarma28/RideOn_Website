@@ -1,0 +1,332 @@
+@{
+    ViewData["Title"] = "User Dashboard";
+}
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 animate-in fade-in duration-700 text-left">
+    <!-- Profile & Request Card -->
+    <div class="lg:col-span-4 space-y-6">
+        <div class="glass-card" data-aos="fade-right">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-700 flex items-center justify-center text-2xl font-black text-white shadow-lg shadow-blue-500/20">
+                    <span id="user-initials">U</span>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold" id="user-fullname">Welcome Back</h2>
+                    <p class="text-xs font-bold text-gray-500 uppercase tracking-widest">Premium Member</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4 mb-8">
+                <div class="bg-white/5 p-4 rounded-2xl border border-white/10">
+                    <p class="text-[10px] font-black text-gray-500 uppercase tracking-tighter mb-1">Loyalty Points</p>
+                    <p class="text-2xl font-black text-blue-400" id="user-points">0</p>
+                </div>
+                <div class="bg-white/5 p-4 rounded-2xl border border-white/10">
+                    <p class="text-[10px] font-black text-gray-500 uppercase tracking-tighter mb-1">Total Rides</p>
+                    <p class="text-2xl font-black text-green-400" id="total-rides">0</p>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold mb-6 flex items-center gap-2 border-t border-white/5 pt-6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-500"><line x1="22" y1="2" x2="11" y2="13"/><polyline points="22 2 15 22 11 13 2 9 22 2"/></svg> 
+                New Ride Request
+            </h3>
+            
+            <div class="space-y-4">
+                <div class="space-y-1">
+                    <div class="flex justify-between items-center ml-1">
+                        <label class="text-xs font-bold text-gray-500">Origin (Pickup)</label>
+                        <button onclick="useCurrentLocation()" class="text-[10px] font-black text-blue-400 hover:text-blue-300 uppercase tracking-tighter transition">📍 Use Current</button>
+                    </div>
+                    <input id="ride-origin" placeholder="Where should we pick you up?" class="w-full bg-white/5 border border-white/10 rounded-xl p-4 outline-none focus:border-blue-500 transition" />
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-bold text-gray-500 ml-1">Destination (Drop-off)</label>
+                    <input id="ride-dest" placeholder="Where are you going?" class="w-full bg-white/5 border border-white/10 rounded-xl p-4 outline-none focus:border-blue-500 transition" />
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold text-gray-500 ml-1">Vehicle</label>
+                        <select id="ride-vehicle" class="w-full bg-slate-800 border border-white/10 rounded-xl p-4 transition outline-none appearance-none">
+                            <option value="0">Bike</option>
+                            <option value="1">Car</option>
+                            <option value="2">Parcel</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold text-gray-500 ml-1">Pricing</label>
+                        <select id="ride-pricing" class="w-full bg-slate-800 border border-white/10 rounded-xl p-4 transition outline-none appearance-none">
+                            <option value="0">Fixed Price</option>
+                            <option value="1">Bidding</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-bold text-gray-500 ml-1">Your Offer (Rs.)</label>
+                    <input id="ride-price" type="number" placeholder="Enter amount" class="w-full bg-white/5 border border-white/10 rounded-xl p-4 outline-none focus:border-blue-500 transition text-2xl font-black" />
+                </div>
+                <button onclick="handlePostRide()" id="btn-ride-submit" class="w-full bg-blue-600 hover:bg-blue-700 py-4 rounded-xl font-extrabold transition shadow-lg shadow-blue-600/20 group">
+                    <span class="inline-block group-hover:scale-110 transition-transform">Request Ride Now</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Payment & Wallet Card -->
+        <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-yellow-500"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                Payment & Wallet
+            </h3>
+            
+            <div class="space-y-6">
+                <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-2xl border border-white/10 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                    </div>
+                    <p class="text-xs font-bold text-gray-500 uppercase tracking-[0.2em] mb-1">Available Balance</p>
+                    <p class="text-3xl font-black text-white">Rs. 2,450.00</p>
+                    <button class="mt-4 text-xs font-bold text-blue-400 hover:text-blue-300 transition">+ Top Up Wallet</button>
+                </div>
+
+                <div class="space-y-3">
+                    <p class="text-xs font-bold text-gray-500 uppercase tracking-widest ml-1">Supported Methods</p>
+                    <div class="grid grid-cols-3 gap-2">
+                        <div class="bg-white/5 border border-white/10 p-3 rounded-xl flex flex-col items-center gap-2 hover:bg-white/10 transition cursor-pointer group">
+                            <div class="w-8 h-8 rounded-full bg-green-600/20 flex items-center justify-center text-green-500 group-hover:scale-110 transition font-black">e</div>
+                            <span class="text-[10px] font-bold">eSewa</span>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 p-3 rounded-xl flex flex-col items-center gap-2 hover:bg-white/10 transition cursor-pointer group">
+                            <div class="w-8 h-8 rounded-full bg-purple-600/20 flex items-center justify-center text-purple-500 group-hover:scale-110 transition font-black">K</div>
+                            <span class="text-[10px] font-bold">Khalti</span>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 p-3 rounded-xl flex flex-col items-center gap-2 hover:bg-white/10 transition cursor-pointer group">
+                            <div class="w-8 h-8 rounded-full bg-blue-600/20 flex items-center justify-center text-blue-500 group-hover:scale-110 transition font-black">$</div>
+                            <span class="text-[10px] font-bold">Cash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- My Rides List -->
+    <div class="lg:col-span-8 space-y-6">
+        <div class="glass-card" data-aos="fade-left">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-500"><polyline points="20 6 9 17 4 11"/></svg>
+                    My Activity
+                </h3>
+                <button onclick="loadMyRides()" class="text-xs font-bold text-blue-400 hover:text-blue-300 transition">Refresh</button>
+            </div>
+            <div id="my-rides-list" class="space-y-4">
+                <!-- Loaded via AJAX -->
+            </div>
+        </div>
+
+        <div id="driver-section" class="glass border-green-500/10 p-8 rounded-3xl space-y-6" data-aos="fade-up">
+            <div class="flex justify-between items-center">
+                <h3 class="text-xl font-bold text-green-400 flex items-center gap-2">
+                    <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div> Available Near You
+                </h3>
+                <span class="text-xs font-bold text-gray-500 tracking-widest uppercase">Driver Mode</span>
+            </div>
+            <div id="available-rides-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Loaded via AJAX -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal for Bids -->
+<div id="bids-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-slate-950/80 backdrop-blur-md p-6">
+    <div class="glass-card max-w-md w-full border-white/20 shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+        <div class="flex justify-between items-center mb-8">
+            <div>
+                <h3 class="text-2xl font-black">Driver Offers</h3>
+                <p class="text-xs text-gray-500 font-bold uppercase tracking-widest mt-1">Select your preferred driver</p>
+            </div>
+            <button onclick="$('#bids-modal').addClass('hidden')" class="bg-white/5 hover:bg-white/10 p-2 rounded-full transition text-gray-400 hover:text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="rotate-45"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+        </div>
+        <div id="bids-list" class="space-y-4 max-h-[50vh] overflow-y-auto pr-2">
+            <!-- Loaded via AJAX -->
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            loadMyRides();
+            loadAvailableRides();
+            loadUserData();
+        });
+
+        function loadUserData() {
+            const username = localStorage.getItem('username') || 'Member';
+            $('#user-fullname').text(username);
+            $('#user-initials').text(username.charAt(0).toUpperCase());
+
+            RideOn.getLoyaltyPoints().done(function(points) {
+                $('#user-points').text(points);
+            });
+        }
+
+        function useCurrentLocation() {
+            const originInput = $('#ride-origin');
+            originInput.val('Locating...').prop('disabled', true);
+            
+            if (!navigator.geolocation) {
+                alert("Geolocation is not supported by your browser");
+                originInput.val('').prop('disabled', false);
+                return;
+            }
+
+            navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                    // In a real app, we would reverse-geocode this. 
+                    // For now, we'll put the coordinates.
+                    originInput.val(`Current Location (${pos.coords.latitude.toFixed(4)}, ${pos.coords.longitude.toFixed(4)})`).prop('disabled', false);
+                },
+                () => {
+                    alert("Unable to retrieve your location");
+                    originInput.val('').prop('disabled', false);
+                }
+            );
+        }
+
+        function handlePostRide() {
+            const data = {
+                origin: $('#ride-origin').val(),
+                destination: $('#ride-dest').val(),
+                vehicleType: parseInt($('#ride-vehicle').val()),
+                pricingMode: parseInt($('#ride-pricing').val()),
+                proposedPrice: parseFloat($('#ride-price').val())
+            };
+
+            if (!data.origin || !data.destination || isNaN(data.proposedPrice)) {
+                alert('Please fill all fields correctly');
+                return;
+            }
+
+            const btn = $('#btn-ride-submit');
+            const originalText = btn.html();
+            btn.prop('disabled', true).html('Requesting...');
+
+            RideOn.postRideRequest(data).done(function() {
+                alert('Ride requested successfully!');
+                $('#ride-origin, #ride-dest, #ride-price').val('');
+                loadMyRides();
+                loadAvailableRides();
+            }).fail(err => {
+                alert('Failed to post ride: ' + err.responseText);
+            }).always(() => {
+                btn.prop('disabled', false).html(originalText);
+            });
+        }
+
+        function loadMyRides() {
+            RideOn.getMyRides().done(function(rides) {
+                const list = $('#my-rides-list');
+                list.empty();
+                $('#total-rides').text(rides.length);
+                
+                if (rides.length === 0) {
+                    list.append('<p class="text-center text-gray-500 py-10">No ride history yet.</p>');
+                    return;
+                }
+                rides.forEach(r => {
+                    list.append(`
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 flex justify-between items-center group hover:bg-white/[0.07] transition duration-500">
+                            <div class="space-y-1">
+                                <div class="flex items-center gap-3">
+                                    <h4 class="text-lg font-bold">${r.origin} &rarr; ${r.destination}</h4>
+                                    <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-widest ${r.status === 'Accepted' ? 'bg-green-600/20 text-green-400' : 'bg-blue-600/20 text-blue-400'}">
+                                        ${r.status}
+                                    </span>
+                                </div>
+                                <p class="text-sm text-gray-400 font-medium">${r.vehicleType} | ${r.pricingMode} | Offer: <span class="text-white font-bold">Rs. ${r.proposedPrice}</span></p>
+                            </div>
+                            ${r.status === 'Pending' ? `<button onclick="showBids(${r.id})" class="bg-blue-600 hover:bg-blue-700 px-6 py-2.5 rounded-xl text-sm font-bold transition shadow-lg shadow-blue-600/20">View Bids</button>` : ''}
+                        </div>
+                    `);
+                });
+            });
+        }
+
+        function loadAvailableRides() {
+            RideOn.getAvailableRides().done(function(rides) {
+                const list = $('#available-rides-list');
+                list.empty();
+                rides.forEach(r => {
+                    list.append(`
+                        <div class="glass-card !p-5 space-y-4 hover:border-green-500/40 transition duration-500">
+                            <div class="flex justify-between items-start">
+                                <span class="bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest">${r.vehicleType}</span>
+                                <span class="font-black text-xl text-green-400">Rs. ${r.proposedPrice}</span>
+                            </div>
+                            <p class="font-bold text-sm leading-tight">${r.origin} <br/> <span class="text-gray-500 font-normal">to</span> <br/> ${r.destination}</p>
+                            <div class="flex gap-2">
+                                <input type="number" id="bid-input-${r.id}" value="${r.proposedPrice}" class="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 outline-none text-sm font-bold" />
+                                <button onclick="placeBid(${r.id})" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-bold transition">Bid</button>
+                            </div>
+                        </div>
+                    `);
+                });
+            }).fail(err => {
+                if (err.status === 403) $('#driver-section').hide();
+            });
+        }
+
+        function placeBid(rideId) {
+            const price = parseFloat($(`#bid-input-${rideId}`).val());
+            RideOn.postBid(rideId, price).done(() => {
+                alert('Bid placed successfully!');
+                loadAvailableRides();
+            });
+        }
+
+        function showBids(rideId) {
+            RideOn.getBidsForRide(rideId).done(function(bids) {
+                const list = $('#bids-list');
+                list.empty();
+                if (bids.length === 0) {
+                    list.append('<p class="text-center text-gray-500 py-10 font-bold">No bids yet...</p>');
+                }
+                bids.forEach(b => {
+                    list.append(`
+                        <div class="bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 hover:bg-white/[0.08] transition">
+                            <div class="flex justify-between items-center">
+                                <div class="space-y-1">
+                                    <p class="font-black text-lg">${b.driverName}</p>
+                                    <p class="text-2xl font-black text-green-400">Rs. ${b.bidPrice}</p>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <select id="pay-method-${b.id}" class="bg-slate-800 border border-white/10 rounded-lg px-3 py-2 text-xs font-bold outline-none">
+                                        <option value="Cash">Cash</option>
+                                        <option value="eSewa">eSewa</option>
+                                        <option value="Khalti">Khalti</option>
+                                    </select>
+                                    <button onclick="acceptBid(${b.id})" class="bg-blue-600 hover:bg-blue-700 px-6 py-2 rounded-xl font-black text-sm transition shadow-lg shadow-blue-600/20">Accept & Pay</button>
+                                </div>
+                            </div>
+                        </div>
+                    `);
+                });
+                $('#bids-modal').removeClass('hidden');
+            });
+        }
+
+        function acceptBid(bidId) {
+            const payMethod = $(`#pay-method-${bidId}`).val();
+            RideOn.acceptBid(bidId, payMethod).done(() => {
+                alert(`Bid accepted! Payment processed via ${payMethod}.`);
+                $('#bids-modal').addClass('hidden');
+                loadMyRides();
+                loadUserData(); // Refresh points
+            });
+        }
+    </script>
+}
